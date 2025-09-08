@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- this html is supposed to be studying purposes but i'll use it to save time. -->  
+<!-- WE LOVE YOU SIR TTvTT -->  
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <!--initial zoom level when the page is first loaded--> <!--1.0 means 100% inital zoom-->
+  <!-- CHATGPT said:-->
+  <!--This meta tag is essential for making your website mobile-friendly and responsive by 
+  telling browsers how to control the page’s dimensions and scaling on different devices.-->  
+  <title>TechL!fe Magazine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <!--got the link from chatgpt tho-->
+  
+
+  <style>
+    /* header text, header font and color */
+    body {
+      font-family: 'Merriweather', serif;
+      margin: 0;
+      background-color: #fff;
+      color: #060101f0;
+      text-align: center;
+    }
+
+    /* Header */
+    .header {
+      border-bottom: 1px solid #ddd; /* separates itself from the header pic */
+      padding: 7px 0;
+    }
+
+    /* Header that separates the TechL!fe logo and subscribe*/
+    /* with flex and justify-content being the main actors */
+    .header .container { 
+      max-width: 1250px; /* the bigger the farther the spaces between the two texts */
+      margin: 0 auto;
+      padding: 0 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* logo specs */
+    .header .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      color: black; /* BLACK TechL!fe Logo */
+      font-family: serif;
+    }
+
+
+    /* avoids the hero pic to be all over the place (over stretching or overflowing)*/
+    .hero img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+    }
+
+    /* the sub head specs (color, margin, font size) */
+    .hero .subhead {
+      font-size: 1rem;
+      color: #725a5a;
+      max-width: 800px; /* the smaller the more it becomes a poet alignment like */
+      margin: 0 auto 10px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #000;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    /* for the subscribe button */
+    /* without this it'll be just a boring link button */
+    .header .nav a {
+      text-decoration: none;
+      color: #d60000;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    /* footer font size and color and height */
+    .footer-note {
+      font-size: 0.8rem;
+      color: #aaa;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top navigation bar -->
+  <header class="header">
+    <div class="container">
+      <div class="logo" style="font-size: x-large;"> 
+        TechL<span style="font-size: xx-large; color: red;"><em>!</em></span>fe </div> 
+      <nav class="nav">
+        <a href="#" style="font-size: medium;">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Article hero -->
+  <section class="hero">
+    <img src="light.png" alt="Lifestyle Article Hero">
+    <h1 class="headline">TechL<span style="font-size: xx-large; color: red;"><i>!</i>
+        </span>fe at its   <span style="color: gold;">FINEST</span>!</h1> 
+    <p class="subhead">See how Technology flows with LIFE.</p>
+  </section> <br> <br>
+
+
+  <style> /* baskerville old face supremacy!!! */
+    body { 
+      margin: 0;
+      padding: 0;
+      font-family: "Baskerville Old Face", "Baskerville", serif;
+      background-color: #fff;
+      color: #111;
+      line-height: 1.6;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      gap: 40px;
+    }
+
+    .essay {
+      flex: 1;
+      font-size: 1.3rem;
+      text-align:justify;
+    }
+
+    .essay p {
+      margin-bottom: 1.5rem;
+    }
+
+    .image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image img {
+      max-width: 100%;
+      height: auto;
+      border: 2px solid #000;
+    }
+  </style>
+</head>
+
+
+<body> <!-- The simple essay -->
+
+  <div class="container">
+    <div class="essay">
+      <p>
+        Technology is no longer just a tool; it has become a natural part of modern living. 
+        From stylish smartphones to smart homes, innovation blends smoothly with lifestyle, shaping the way people connect, 
+        create, and enjoy everyday routines. Each device is not only useful but also reflects personal taste, ambition, 
+        and the desire to live with comfort, efficiency, and a sense of style. Technology has become a companion 
+        that makes life faster, easier, and more inspiring.
+      </p>
+      <p>
+        The mix of technology and lifestyle goes beyond convenience and has changed how we experience the world around us. 
+        Streaming platforms bring shared cultural moments into homes, wearable devices turn health and fashion into one, 
+        and digital spaces allow people to express their personalities in new ways. Technology helps create opportunities 
+        for growth, creativity, and connection while adding elegance to daily life. By embracing these changes, people today 
+        are learning how to balance simplicity and innovation, living beautifully while staying connected to the modern world.
+      </p>
+    </div>
+
+    <div class="image">
+      <img src="lifestyle.png" alt="Lifestyle with TECHNOLOGY">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+
+    <div class="footer-note">
+      COPYRIGHT © 2025 TechL!fe. <br>
+      Author: JSINTH
+    </div>
+  </footer>
+
+</body>
+</html>
